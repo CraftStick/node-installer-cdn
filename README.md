@@ -23,6 +23,8 @@ The script sets up a VPN on your server (VLESS on the Xray engine) and hides it 
 
 Run the installer on a clean server — it rewrites nginx configuration, installs Docker and enables the `ufw` firewall with a deny-by-default policy. See [README.ru.md](README.ru.md) for the full step-by-step installation, CDN setup, flags and troubleshooting.
 
+> **Remnawave hosts:** the host address is taken from the Yandex Cloud CDN edge-IP list at <https://tech.cdn.yandex.net/prefixes/yc.json> — pick an IP from those presence-point prefixes and put it into the host.
+
 ## License
 
 [MIT](LICENSE) — copy, modify and embed it anywhere, including in commercial projects. The one condition is keeping the license text and attribution.
